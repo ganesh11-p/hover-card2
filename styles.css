@@ -1,0 +1,24 @@
+.card{
+    height: auto;
+    min-height: 400px;
+    width: 350px;
+    background-image: url("./Assests/images/sr\ kalyanamandapam.jpg");
+    background-size: cover;
+    border: 2px solid rgb(27, 2, 2);
+}
+
+.Text{
+    padding: 20px 40px;
+    text-align: center;
+    font-size: 24px;
+    color: rgb(14, 1, 1);
+    opacity: 0;
+    font-style: italic;
+    font-weight: 600;
+}
+
+.card:hover .Text{
+    opacity: 1;
+    backdrop-filter:blur(10px);
+    
+}
